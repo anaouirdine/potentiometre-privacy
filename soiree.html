@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Potentiomètre – Mode Soirée</title><style>
+body{font-family:system-ui,sans-serif;margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,#2f5fe0,#1b45be);color:#fff;text-align:center}
+main{max-width:420px;padding:24px;box-sizing:border-box}h1{font-size:2rem;margin:.2em 0}p{font-size:1.1rem;line-height:1.5}
+#code{font:700 2.4rem ui-monospace,monospace;letter-spacing:.15em}
+a.b{display:block;background:#fff;color:#1b45be;font-weight:700;font-size:1.15rem;padding:16px;border-radius:14px;text-decoration:none;margin:20px 0}
+a.s{color:#fff}small{opacity:.9}</style></head><body><main>
+<h1>Mode Soirée</h1>
+<p>Qui, dans cette pièce, connaît quelqu'un que vous connaissez aussi ? Quand vos téléphones le découvrent, ils vibrent et affichent le même mot-surprise.</p>
+<p id="code"></p>
+<a class="b" id="go" href="https://play.google.com/store/apps/details?id=app.potentiometre">Rejoindre la soirée</a>
+<p><small>Sans l'application ? <a class="s" href="https://play.google.com/store/apps/details?id=app.potentiometre">Installez Potentiomètre</a> (Android, gratuit), puis scannez de nouveau.</small></p>
+<p><small>Vos contacts sont comparés chiffrés, jamais affichés.</small></p>
+</main><script>
+var c=location.hash.slice(1).toUpperCase(),s="https://play.google.com/store/apps/details?id=app.potentiometre";
+if(/^[A-HJ-NP-Z2-9]{6}$/.test(c)){document.getElementById("code").textContent=c;
+document.getElementById("go").href="intent://soiree/"+c+"#Intent;scheme=potentiometre;package=app.potentiometre;S.browser_fallback_url="+encodeURIComponent(s)+";end"}
+</script></body></html>

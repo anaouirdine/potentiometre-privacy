@@ -16,16 +16,16 @@
 <p><a href="index.html">Version française</a></p>
 <h1>Potentiomètre – Privacy policy</h1>
 <div>
-<p class="meta">Publisher: Doul · Contact: <a href="mailto:contact@doul.fr">contact@doul.fr</a> · Last updated: 19 October 2026</p>
+<p class="meta">Publisher: Doul · Contact: <a href="mailto:contact@doul.fr">contact@doul.fr</a> · Last updated: 24 December 2026</p>
 
-<p>Potentiomètre uses Bluetooth to detect another phone running the app a few metres away, and privately computes whether you share at least one contact. The app is designed so that <strong>your data stays on your phone</strong>.</p>
+<p>Potentiomètre uses Bluetooth to detect another phone running the app a few metres away, and privately computes whether you share at least one contact. The optional Remote duo compares two address books the same way over the Internet. <strong>Nobody but you can read your contacts, not even us.</strong></p>
 
 <h2>1. Data processed</h2>
 <ul>
-  <li><strong>Contacts</strong> (phone numbers and names): read in memory only during an encounter, normalised, turned into encrypted values, then cleared from memory. Never written to disk or sent to a server.</li>
+  <li><strong>Contacts</strong> (phone numbers and names): read in memory for an encounter, a duo or the word of the week, then cleared from memory. The address book is never copied. Only the people tied to your actions are stored, encrypted, on your phone: the one behind the word of the week, the common friend you name, the friend you challenge, the hosts of a party.</li>
   <li><strong>Your phone number</strong> (optional): stored encrypted on your phone. Only used, through private computation, to stay quiet with people who already have you in their contacts.</li>
   <li><strong>Blocked numbers</strong> you enter: stored encrypted on your phone.</li>
-  <li><strong>Your Matches</strong> (date, surprise word, optional note, pair secret): stored encrypted on your phone.</li>
+  <li><strong>Your Matches</strong> (date, surprise word, optional note, pair secret), <strong>your cards and your duos</strong> (challenged friend, date, result): stored encrypted on your phone.</li>
   <li><strong>App settings</strong>: stored on your phone.</li>
 </ul>
 
@@ -33,27 +33,36 @@
 <p>During an encounter, the two phones exchange over Bluetooth, through an end-to-end encrypted channel (X25519, ChaCha20-Poly1305), single-use cryptographic values (private set intersection on the Ristretto255 curve, with fresh keys for every encounter). These values cannot be used to recover your numbers or names. Each phone only learns how many contacts are shared (shown up to “20+”). In the optional Hint mode, turned on by both people, each phone may show the initial of <em>its own</em> common contact; no name is transmitted.</p>
 <p>The Bluetooth advertisement only contains a regularly renewed random identifier: no name, number or location.</p>
 
-<h2>3. What we don’t do</h2>
+<h2>3. Remote duo (optional, over the Internet)</h2>
+<p>Nothing is sent unless you start or take a challenge. When you do, the mobile numbers in your address book are turned into single-use encrypted values on your phone, then left on our relay (doul.fr) for the other phone to compare. No name is sent.</p>
 <ul>
-  <li>No server receives your contacts, Matches or number. The Android app does not even request Internet access.</li>
+  <li>The key is in the challenge link, which you send to your friend yourself. The relay never receives it: it can read neither your numbers nor the result.</li>
+  <li>You and your friend only learn how many contacts you share.</li>
+  <li>Encrypted messages are no longer accessible after 7 days; they are then erased the next time the relay is used.</li>
+  <li>As with any website, the hosts of the relay (doul.fr) and of the challenge page (GitHub Pages) see the connecting IP address and may keep it in their technical logs. We do not use it.</li>
+</ul>
+
+<h2>4. What we don’t do</h2>
+<ul>
+  <li>No server receives your contacts in readable form, nor your Matches, nor your number. The app only uses the Internet for the Remote duo; the optional donation and updates go through Google Play.</li>
   <li>No ads, no trackers, no analytics, no data resale.</li>
   <li>No location is used.</li>
   <li>No chat, no profile, no photos.</li>
 </ul>
 
-<h2>4. Retention and your rights</h2>
-<p>Data stays on your phone until you delete it. From the settings you can export all your data (JSON), forget a Match, or delete everything. Uninstalling the app erases all its data: there is no cloud backup. For any question about your data, contact us at the address above.</p>
+<h2>5. Retention and your rights</h2>
+<p>Data on your phone stays there until you delete it. From the settings you can export all your data (JSON), forget a Match, or delete everything. Uninstalling the app erases all its data: there is no cloud backup. For any question about your data, contact us at the address above.</p>
 
-<h2>5. Third-party contacts</h2>
-<p>People in your address book may not use the app. Their details never leave your phone in readable form and are never stored outside your address book.</p>
+<h2>6. Third-party contacts</h2>
+<p>People in your address book may not use the app. Their details never leave your phone in readable form and are only used as described here.</p>
 
-<h2>6. Minimum age</h2>
+<h2>7. Minimum age</h2>
 <p>Potentiomètre is for people aged 16 and over.</p>
 
-<h2>7. Legal basis (GDPR)</h2>
-<p>Processing is based on your consent, given by turning on Potentiomètre mode and granting the permissions. You can withdraw it at any time by turning the mode off, revoking the permissions or uninstalling the app.</p>
+<h2>8. Legal basis (GDPR)</h2>
+<p>Processing is based on your consent, given by turning on Encounters, by starting or taking a duo, and by granting the permissions. You can withdraw it at any time by turning Encounters off, revoking the permissions or uninstalling the app.</p>
 
-<h2>8. Changes</h2>
+<h2>9. Changes</h2>
 <p>Any change to this policy will be published on this page with a new update date.</p>
 </div>
 </body>
